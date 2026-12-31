@@ -18,6 +18,8 @@ Beach volleyball for jelly creatures with no arms. A 3D game for the TV (three.j
 
 Three touches a side. Win by two. Back or Esc pauses.
 
+Power-ups float over the court: pop a bubble with the ball or your head and your team gets it. Turn them off in the match options.
+
 ## Address switches
 
 - `?fx=lite` fastest picture, `?fx=full` best picture. By default the game lowers its own resolution when the TV is slow.
@@ -31,4 +33,6 @@ No server, no accounts. Phones connect straight to the TV's browser (WebRTC, int
 
 `js/physics.js` rules, physics and computer players. `js/world.js` the beach. `js/gloops.js` characters, ball, title. `js/game.js` the TV. `js/phone.js` the controller. `js/net.js` the link. `js/text.js` every word.
 
-Music, sound effects, clouds and textures were made with code for this game. three.js, PeerJS and qrcode-generator are MIT licensed; the fonts Chango and Baloo 2 are under the SIL Open Font License.
+## Made with Runway
+
+The trailer (`video/`), the narrator in both languages (`audio/voice-*.mp3`), the eight cup posters (`img/p*.webp`) and the power-up art (`img/pow.webp`) were generated with Runway. Music, sound effects, clouds and textures were made with code for this game. three.js, PeerJS and qrcode-generator are MIT licensed; the fonts Chango and Baloo 2 are under the SIL Open Font License.
